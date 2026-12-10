@@ -274,7 +274,7 @@ export const BlogPosts: BlogPost[] = [
         tags: [Tag.Food, Tag.Games, Tag.Health, Tag.Tech, Tag.Work],
         body: `<b>Job Update! </b><br>
         I've been low-key looking at new positions over the past year. Not really applying to jobs hardcore, but keeping an open mind.
-        Well, a recruiter reached out saying that Humana is hiring. They asked what I wanted, I gave a number at the highest on their pay range.
+        Well, a recruiter reached out saying that a company is hiring. They asked what I wanted, I gave a number at the highest on their pay range.
         I didn't put much thought into it, but then an interview date was set. I had the interview and didn't get much of an update for a week or two.
         After, they actually wanted a second interview! The recruiter gave me a bit of an ego: he hadn't had anyone get this far yet.
         So we set up the second date. It was mostly the same as the previous interview, just with a few different people.
