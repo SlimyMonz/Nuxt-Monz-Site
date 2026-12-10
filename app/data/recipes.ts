@@ -13,7 +13,7 @@ export const Recipes: Recipe[] = [
             "Perfect for hot weather when you want something cool and refreshing to eat. Pair with some cold, pre-cooked penne!",
         img: "/recipes/cucumber_feta_tomato_salad.jpg",
         ingredients: [
-            { quantity: 4, unit: "lb", name: "Roma tomatoes, chopped" },
+            { quantity: 4, name: "Roma tomatoes, chopped" },
             {
                 quantity: 1,
                 name: "cucumber, sliced",
